@@ -214,3 +214,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# 忽略整个 dataset 文件夹
+ultralytics/dataset/
+
+# 如果你想保留某些文件，比如 data.yaml，就可以反向规则
+!ultralytics/dataset/data.yaml
